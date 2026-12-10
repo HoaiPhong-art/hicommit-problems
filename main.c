@@ -1,7 +1,7 @@
 #include <stdio.h>
 int main(void);
 double w, h;
-scanf("%lf %lf", &w, &h
+scanf("%lf %lf", &w, &h)
 printf("%s\n", phan_loai_bmi(w, h));
 double m = h / 100.0;
 double bmi = w / (m * m);
