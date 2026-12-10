@@ -1,6 +1,8 @@
-#include <stdio.h>
+
+#include <iostream>
 int main() {
     double dtb, drl;
+    cin >> dtb >> drl;
     if (dtb >= 9.0 && drl >= 90) {
         cout << "HOC_BONG_XUAT_SAC";
     }
