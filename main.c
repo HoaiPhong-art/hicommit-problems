@@ -1,10 +1,8 @@
-#include <iostream>
-#include <string>
+#include <stdio.h>
+#include <string.h>
 
-using namespace std;
-
-string xepLoaiHocBong(double dtb, double drl) {
-    string hl, rl;
+const char* xep_loai_hoc_bong(double dtb, double drl) {
+    const char *hl, *rl;
 
     if (dtb >= 9.0) hl = "XUAT_SAC";
     else if (dtb >= 8.0) hl = "GIOI";
@@ -16,24 +14,24 @@ string xepLoaiHocBong(double dtb, double drl) {
     else if (drl >= 70.0) rl = "KHA";
     else rl = "KHONG_DAT";
 
-    if (hl == "XUAT_SAC" && rl == "XUAT_SAC") {
+    if (strcmp(hl, "XUAT_SAC") == 0 && strcmp(rl, "XUAT_SAC") == 0) {
         return "HOC_BONG_XUAT_SAC";
     }
-    if ((hl == "GIOI" && (rl == "TOT" || rl == "XUAT_SAC")) ||
-        (hl == "XUAT_SAC" && rl == "TOT")) {
+    if ((strcmp(hl, "GIOI") == 0 && (strcmp(rl, "TOT") == 0 || strcmp(rl, "XUAT_SAC") == 0)) ||
+        (strcmp(hl, "XUAT_SAC") == 0 && strcmp(rl, "TOT") == 0)) {
         return "HOC_BONG_GIOI";
     }
-    if ((hl == "KHA" && (rl == "KHA" || rl == "TOT" || rl == "XUAT_SAC")) ||
-        ((hl == "GIOI" || hl == "XUAT_SAC") && rl == "KHA")) {
+    if ((strcmp(hl, "KHA") == 0 && (strcmp(rl, "KHA") == 0 || strcmp(rl, "TOT") == 0 || strcmp(rl, "XUAT_SAC") == 0)) ||
+        ((strcmp(hl, "GIOI") == 0 || strcmp(hl, "XUAT_SAC") == 0) && strcmp(rl, "KHA") == 0)) {
         return "HOC_BONG_KHA";
     }
     return "KHONG_DAT";
 }
 
-int main() {
+int main(void) {
     double dtb, drl;
-    if (cin >> dtb >> drl) {
-        cout << xepLoaiHocBong(dtb, drl) << '\n';
+    if (scanf("%lf %lf", &dtb, &drl) == 2) {
+        printf("%s\n", xep_loai_hoc_bong(dtb, drl));
     }
     return 0;
 }
