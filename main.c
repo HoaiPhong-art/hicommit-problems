@@ -1,32 +1,21 @@
-
 #include <stdio.h>
-
 int main() {
-   double %lf dtb, drl; 
-  xep loai hoc luc
-  if(dtb >=9);
-  hocluc = "XUAT_SAC"
-  else if(dtb >=8);
-  hocluc = "GIOI"
-  else if (dtb >=7);
-  hocluc = "KHA"
-  else if (dtb <7);
-  hocluc = "CHUA_DAT"
-  xep loai ren luyen 
-  if (drl >=90);
-  renluyen = "XUAT_SAC"
-  else if (drl <=90);
-  renluyen = "TOT"
-  else if (drl <=80);
-  renluyen = "KHA"
-  else if (drl <70);
-  renluyen = "KHONG_DAT"
-  xet hoc bong
-  if (hocluc == "XUAT_SAC"&& renluyen == "XUAT_SAC")
-  cout << "HOC BONG XUAT SAC";
-  else if (hocluc == "GIOI"&& renluyen == "TOT")
-  
-  
-  
-  return 0;
+    double dtb, drl;
+    if (dtb >= 9.0 && drl >= 90) {
+        cout << "HOC_BONG_XUAT_SAC";
+    }
+    else if ((dtb >= 8.0 && dtb < 9.0 && drl >= 80) ||
+             (dtb >= 9.0 && drl >= 80 && drl < 90)) {
+        cout << "HOC_BONG_GIOI";
+    }
+    else if ((dtb >= 7.0 && dtb < 8.0 && drl >= 70) ||
+             (dtb >= 8.0 && dtb < 9.0 && drl >= 70 && drl < 80) ||
+             (dtb >= 9.0 && drl >= 70 && drl < 80)) {
+        cout << "HOC_BONG_KHA";
+    }
+    else {
+        cout << "KHONG_DAT";
+    }
+    cout << endl;
+    return 0;
 }
