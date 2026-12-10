@@ -1,6 +1,6 @@
 include < stdio.h>
 
-  int main (); {
+  int main () {
      double d, tien;
     scanf("%lf",&d);
     if(d<=1){
