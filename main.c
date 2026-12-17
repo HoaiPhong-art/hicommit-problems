@@ -2,24 +2,24 @@
 
 int main() {
 float dtb;
-  scanf ("%f", &dtb),
+  scanf ("%f", &dtb);
     if (dtb >=9){
-    print ("A\n");
+    printf ("A\n");
     }
   else if (dtb >=8){
-    print ("B+\n");
+    printf ("B+\n");
   }
 else if (dtb >=7){
-  print ("B\n");
+  printf ("B\n");
 }
 else if (dtb >=6){
-  print ("C+\n");
+  printf ("C+\n");
 }
 else if (dtb >=5){
   print ("C\n");
 }
 else {
-  print ("F\n")
+  printf ("F\n");
 }
 
 
