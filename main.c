@@ -16,7 +16,7 @@ else if (dtb >=6){
   printf ("C+\n");
 }
 else if (dtb >=5){
-  print ("C\n");
+  printf ("C\n");
 }
 else {
   printf ("F\n");
